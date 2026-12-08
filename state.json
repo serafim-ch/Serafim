@@ -16,14 +16,20 @@
         "1191100C1": 1795993336,
         "1F43100C6": 1795993336
       },
+      "https://www.sazentea.com/en/products/p822-matcha-shikibu-no-mukashi.html": {
+        "822": 1796748559
+      },
       "https://www.sazentea.com/en/products/p823-matcha-ogurayama.html": {
         "823": 1796052215
+      },
+      "https://www.sazentea.com/en/products/p825-matcha-samidori.html": {
+        "825": 1796748559
       }
     },
     "last_check": {
-      "horiishichimeien.com": 1796703971,
-      "marukyu-koyamaen.co.jp": 1796703971,
-      "sazentea.com": 1796703971
+      "horiishichimeien.com": 1796748559,
+      "marukyu-koyamaen.co.jp": 1796748559,
+      "sazentea.com": 1796748559
     }
   },
   "https://www.marukyu-koyamaen.co.jp/english/shop/products/1151020c1": [
@@ -41,7 +47,13 @@
     "1191100C1",
     "1F43100C6"
   ],
+  "https://www.sazentea.com/en/products/p822-matcha-shikibu-no-mukashi.html": [
+    "822"
+  ],
   "https://www.sazentea.com/en/products/p823-matcha-ogurayama.html": [
     "823"
+  ],
+  "https://www.sazentea.com/en/products/p825-matcha-samidori.html": [
+    "825"
   ]
 }
